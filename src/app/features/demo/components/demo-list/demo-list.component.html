@@ -1,0 +1,8 @@
+﻿<StackLayout>
+    <Label
+        *ngFor="let i of items; let idx = index"
+        [nsRouterLink]="['/demo/detail', idx]"
+        text="{{ i }}"
+        class="list-item">
+    </Label>
+</StackLayout>

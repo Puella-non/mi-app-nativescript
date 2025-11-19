@@ -1,0 +1,48 @@
+.side-nav {
+  width: 240px;
+  height: 100vh;
+  background: #1e1e2f;
+  color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #ffffffcc;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 12px;
+}
+
+a {
+  display: flex;
+  align-items: center;
+  color: #ffffffcc;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+a:hover {
+  background: #2a2a42;
+}
+
+a.active {
+  background: #4c4cff;
+  color: white;
+}
+
+.icon {
+  margin-right: 10px;
+  font-size: 20px;
+}

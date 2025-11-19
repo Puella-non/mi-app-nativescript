@@ -1,0 +1,12 @@
+<nav class="side-nav">
+  <h2 class="title">Menú</h2>
+
+  <ul>
+    <li *ngFor="let item of navItems">
+      <a [routerLink]="item.path" routerLinkActive="active">
+        <span class="icon">{{ item.icon }}</span>
+        {{ item.label }}
+      </a>
+    </li>
+  </ul>
+</nav>
